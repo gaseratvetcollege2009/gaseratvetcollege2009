@@ -9,16 +9,14 @@
   header { background: #0f4c81; color: #fff; padding: 15px 25px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
   nav { display: flex; align-items: center; flex-wrap: wrap; gap: 15px; }
   nav a { color: #fff; text-decoration: none; font-weight: bold; }
-  .lang-switch { display: flex; gap: 5px; }
-  .lang-btn { background: rgba(255,255,255,0.2); color: #fff; border: 1px solid #fff; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: bold; }
+  .lang-btn { background: transparent; color: #fff; border: 1px solid #fff; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-weight: bold; }
   .lang-btn.active { background: #fff; color: #0f4c81; }
-  .hero { background: #16609c; color: #fff; text-align: center; padding: 50px 20px; }
-  .section { max-width: 1000px; margin: 35px auto; padding: 0 20px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; }
-  .card { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
-  .card h3 { margin-top: 10px; color: #0f4c81; }
-  .news-img { width: 100%; height: 190px; object-fit: cover; border-radius: 6px; background: #e1e8ed; }
-  .date { color: #666; font-size: 13px; margin-bottom: 8px; display: block; }
+  .hero { background: #16609c; color: #fff; text-align: center; padding: 45px 20px; }
+  .section { max-width: 1050px; margin: 35px auto; padding: 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .card { background: #fff; padding: 18px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+  .card img { width: 100%; height: 175px; object-fit: cover; border-radius: 6px; background: #dde5ec; }
+  .card h3 { margin: 12px 0 6px; color: #0f4c81; }
   form { background: #fff; padding: 20px; border-radius: 8px; display: grid; gap: 12px; }
   input, select, textarea, button[type="submit"] { padding: 10px; font-size: 15px; border: 1px solid #ccc; border-radius: 5px; }
   button[type="submit"] { background: #0f4c81; color: #fff; border: none; cursor: pointer; font-weight: bold; }
@@ -28,123 +26,95 @@
 <body>
 
 <header>
-  <div style="display:flex; align-items:center; gap:12px;">
-    <img src="logo.jpg" alt="Gasera TVET Logo" style="height:52px; width:52px; border-radius:50%; background:#fff; padding:2px;">
-    <div><strong>Gasera TVET College</strong> | Kolleejjii BLTO Gaasaraa</div>
+  <div style="display:flex; align-items:center; gap:10px;">
+    <img src="logo.jpg" alt="Logo" style="height:50px; width:50px; border-radius:50%; background:#fff;">
+    <strong>Gasera TVET College</strong>
   </div>
   <nav>
-    <a href="#about" data-om="Waa'ee" data-en="About">Waa'ee</a>
     <a href="#programs" data-om="Sagantaalee" data-en="Programs">Sagantaalee</a>
-    <a href="#news" data-om="Oduu fi Hojiiwwan" data-en="News & Activities">Oduu fi Hojiiwwan</a>
-    <a href="#register" data-om="Galmee" data-en="Registration">Galmee</a>
-    <a href="#contact" data-om="Quunnamtii" data-en="Contact">Quunnamtii</a>
-    <div class="lang-switch">
-      <button type="button" class="lang-btn active" id="btn-om" onclick="setLang('om')">Afaan Oromoo</button>
-      <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
-    </div>
+    <a href="#news" data-om="Oduu" data-en="News">Oduu</a>
+    <a href="#register" data-om="Galmee" data-en="Register">Galmee</a>
+    <button type="button" class="lang-btn active" id="btn-om" onclick="switchLang('om')">Afaan Oromoo</button>
+    <button type="button" class="lang-btn" id="btn-en" onclick="switchLang('en')">English</button>
   </nav>
 </header>
 
 <section class="hero">
   <h1 data-om="Ogummaan Jireenya Jijjiira" data-en="Skills Transform Lives">Ogummaan Jireenya Jijjiira</h1>
-  <p data-om="Leenjii qabatamaa fi kalaqaan carraa hojii uumuu cimsuu (Bara Hundeeffamaa: 2009)." data-en="Empowering youth with practical technical skills, innovation, and job creation (Established: 2009 EC).">Leenjii qabatamaa fi kalaqaan carraa hojii uumuu cimsuu (Bara Hundeeffamaa: 2009).</p>
-</section>
-
-<section id="about" class="section">
-  <h2 data-om="Waa'ee Kolleejjii Keenya" data-en="About Our College">Waa'ee Kolleejjii Keenya</h2>
-  <p data-om="Kolleejjiin BLTO Gaasaraa barattootaaf dandeettii hojii qabatamaa fi of danda'uu horachiisuun misooma hawaasaa deeggara." data-en="Gasera Technical and Vocational Education and Training (TVET) College equips trainees with practical skills and self-reliance to support community development.">Kolleejjiin BLTO Gaasaraa barattootaaf dandeettii hojii qabatamaa fi of danda'uu horachiisuun misooma hawaasaa deeggara.</p>
+  <p data-om="Kolleejjii BLTO Gaasaraa — Leenjii Qabatamaa fi Kalaqa (Bara 2009)." data-en="Gasera TVET College — Practical Skills and Innovation (Est. 2009).">Kolleejjii BLTO Gaasaraa — Leenjii Qabatamaa fi Kalaqa (Bara 2009).</p>
 </section>
 
 <section id="programs" class="section">
   <h2 data-om="Sagantaalee Leenjii (9)" data-en="Training Programs (9)">Sagantaalee Leenjii (9)</h2>
   <div class="grid">
-    <div class="card"><h3>🌾 Crop Production</h3><p data-om="Oomisha midhaanii, kunuunsa biqiltuu fi mala qonnaa fooyya'aa." data-en="Crop cultivation, plant care, and modern agricultural practices.">Oomisha midhaanii, kunuunsa biqiltuu fi mala qonnaa fooyya'aa.</p></div>
-    <div class="card"><h3>🐄 Animal Health</h3><p data-om="Eegumsa fayyaa beeyladaa fi ittisa dhukkubaa." data-en="Livestock healthcare, disease prevention, and veterinary services.">Eegumsa fayyaa beeyladaa fi ittisa dhukkubaa.</p></div>
-    <div class="card"><h3>🧵 Garment Production</h3><p data-om="Dizaayinii uffataa, muruufi hodhuu ammayyaa." data-en="Fashion design, cutting, sewing, and modern garment manufacturing.">Dizaayinii uffataa, muruufi hodhuu ammayyaa.</p></div>
-    <div class="card"><h3>⚙ Mechanics</h3><p data-om="Suphaa maashinootaa fi hojii sibiilaa garaagaraa." data-en="Machinery maintenance, diagnostics, and mechanical servicing.">Suphaa maashinootaa fi hojii sibiilaa garaagaraa.</p></div>
-    <div class="card"><h3>💻 Hardware Networking</h3><p data-om="Kompiitara suphuu fi networkii ijaaruu." data-en="Computer repair, network installation, and IT troubleshooting.">Kompiitara suphuu fi networkii ijaaruu.</p></div>
-    <div class="card"><h3>🌐 Web & Database</h3><p data-om="Weebsaayitii ijaaruu fi kuusdeetaa bulchuu." data-en="Website development, database administration, and digital services.">Weebsaayitii ijaaruu fi kuusdeetaa bulchuu.</p></div>
-    <div class="card"><h3>🏗 Structural Construction</h3><p data-om="Hojii ijaarsaa gamoo fi dubbisa kaartaa." data-en="Building construction, blueprint reading, and masonry work.">Hojii ijaarsaa gamoo fi dubbisa kaartaa.</p></div>
-    <div class="card"><h3>🪵 Wood Work Technology</h3><p data-om="Hojii mukaa fi meeshaalee manaa qulqullina qaban tolchuu." data-en="Carpentry, cabinetry, and quality furniture manufacturing.">Hojii mukaa fi meeshaalee manaa qulqullina qaban tolchuu.</p></div>
-    <div class="card"><h3>⚡ Electrical Electronics</h3><p data-om="Meeshaalee elektirikii fi elektirooniksii suphuu." data-en="Inspection, repair, and maintenance of electrical and electronic equipment.">Meeshaalee elektirikii fi elektirooniksii suphuu.</p></div>
+    <div class="card"><img src="https://unsplash.com" alt="Crop"><h3>Crop Production</h3><p data-om="Oomisha midhaanii fi mala qonnaa fooyya'aa." data-en="Crop farming and modern agricultural methods.">Oomisha midhaanii fi mala qonnaa fooyya'aa.</p></div>
+    <div class="card"><img src="https://unsplash.com" alt="Animal"><h3>Animal Health</h3><p data-om="Eegumsa fayyaa beeyladaa fi ittisa dhukkubaa." data-en="Livestock healthcare and disease prevention.">Eegumsa fayyaa beeyladaa fi ittisa dhukkubaa.</p></div>
+    <div class="card"><img src="https://unsplash.com" alt="Garment"><h3>Garment Production</h3><p data-om="Dizaayinii uffataa, muruufi hodhuu ammayyaa." data-en="Fashion design, cutting, and garment sewing.">Dizaayinii uffataa, muruufi hodhuu ammayyaa.</p></div>
+    <div class="card"><img src="https://unsplash.com" alt="Mechanics"><h3>Mechanics</h3><p data-om="Suphaa maashinootaa fi hojii teeknikaa." data-en="Machinery servicing and mechanical repair.">Suphaa maashinootaa fi hojii teeknikaa.</p></div>
+    <div class="card"><img src="https://unsplash.com" alt="Hardware"><h3>Hardware Networking</h3><p data-om="Kompiitara suphuu fi networkii ijaaruu." data-en="Computer maintenance and network setup.">Kompiitara suphuu fi networkii ijaaruu.</p></div>
+    <div class="card"><img src="https://unsplash.com" alt="Web"><h3>Web & Database</h3><p data-om="Weebsaayitii ijaaruu fi kuusdeetaa bulchuu." data-en="Web development and database management.">Weebsaayitii ijaaruu fi kuusdeetaa bulchuu.</p></div>
+    <div class="card"><img src="https://unsplash.com" alt="Construction"><h3>Structural Construction</h3><p data-om="Hojii ijaarsaa fi dubbisa kaartaa." data-en="Building construction and blueprint reading.">Hojii ijaarsaa fi dubbisa kaartaa.</p></div>
+    <div class="card"><img src="https://unsplash.com" alt="Wood"><h3>Wood Work Technology</h3><p data-om="Hojii mukaa fi mi'a manaa tolchuu." data-en="Carpentry and quality furniture making.">Hojii mukaa fi mi'a manaa tolchuu.</p></div>
+    <div class="card"><img src="https://unsplash.com" alt="Electrical"><h3>Electrical Electronics</h3><p data-om="Meeshaalee elektirikii fi elektirooniksii suphuu." data-en="Electrical and electronic equipment repair.">Meeshaalee elektirikii fi elektirooniksii suphuu.</p></div>
   </div>
 </section>
 
-<!-- KUTAA ODUU FI HOJIIWWAN KOLLEEJJII -->
 <section id="news" class="section">
   <h2 data-om="Oduu fi Hojiiwwan Kolleejjii" data-en="College News & Activities">Oduu fi Hojiiwwan Kolleejjii</h2>
   <div class="grid">
-
-    <!-- HOJII 1FFAA -->    <!-- HOJII HAARAA -->
     <div class="card">
-      <img src="hojii3.jpg" alt="Hojii Kolleejjii" class="news-img">
-      <h3 data-om="Mata-duree Afaan Oromoo" data-en="English Title">Mata-duree Afaan Oromoo</h3>
-      <span class="date" data-om="📅 Muddee 27, 2026" data-en="📅 December 27, 2026">📅 Muddee 27, 2026</span>
-      <p data-om="Ibsa gabaabaa Afaan Oromootiin asitti barreessi." data-en="Write a short description in English here.">Ibsa gabaabaa Afaan Oromootiin asitti barreessi.</p>
+      <img src="hojii1.jpg" alt="Leenjii Dhaweessummaa">
+      <h3 data-om="Leenjii Dhaweessummaa Aanaa Gaasaraa" data-en="Entrepreneurship Training in Gasera District">Leenjii Dhaweessummaa Aanaa Gaasaraa</h3>
+      <small data-om="Muddee 09/04/2019" data-en="Muddee 09, 2019 E.C.">Muddee 09/04/2019</small>
+      <p data-om="Qindoomina Waajjira Bulchiinsaa Aanaa, Waajjira DCI fi Kolleejjii BLTO Gaasaraatiin hojjettoota mootummaatiif leenjiin dhaweessummaa kennamaa jira. Obboo Zannaba Warqinaa fi Diiniin Kolleejjichaa Inst. Abdurahamaan Umar leenjichi qophaa'ummaa sammuu (Mindset), qusannaa fi guddina diinagdeetiif murteessaa ta'uu ibsaniiru." data-en="Organized jointly by Gasera District Administration, DCI Office, and Gasera TVET College, entrepreneurship training is underway for civil servants. Mr. Zenebe Workina and College Dean Inst. Abdurahman Umer noted its vital role in mindset shift, personal savings, and economic growth.">Qindoomina Waajjira Bulchiinsaa Aanaa, Waajjira DCI fi Kolleejjii BLTO Gaasaraatiin hojjettoota mootummaatiif leenjiin dhaweessummaa kennamaa jira. Obboo Zannaba Warqinaa fi Diiniin Kolleejjichaa Inst. Abdurahamaan Umar leenjichi qophaa'ummaa sammuu (Mindset), qusannaa fi guddina diinagdeetiif murteessaa ta'uu ibsaniiru.</p>
     </div>
-
-    <div class="card">
-      <img src="hojii1.jpg" alt="Leenjii Qabatamaa" class="news-img">
-      <h3 data-om="Leenjii Qabatamaa Barattootaa" data-en="Practical Student Training">Leenjii Qabatamaa Barattootaa</h3>
-      <span class="date" data-om="📅 Muddee 2026" data-en="📅 December 2026">📅 Muddee 2026</span>
-      <p data-om="Barattoonni keenya leenjii qabatamaa kutaa yaalii keessatti haala gaariin hordofaa jiru." data-en="Our trainees are actively engaged in hands-on practical sessions in our workshops.">Barattoonni keenya leenjii qabatamaa kutaa yaalii keessatti haala gaariin hordofaa jiru.</p>
-    </div>
-
-    <!-- HOJII 2FFAA -->
-    <div class="card">
-      <img src="hojii2.jpg" alt="Beeksisa Kolleejjii" class="news-img">
-      <h3 data-om="Beeksisa Galmee Barattoota Haaraa" data-en="New Student Registration Announcement">Beeksisa Galmee Barattoota Haaraa</h3>
-      <span class="date" data-om="📅 Muddee 2026" data-en="📅 December 2026">📅 Muddee 2026</span>
-      <p data-om="Galmeen barattoota haaraa sagantaalee leenjii hundaaf kolleejjii keenyatti gaggeeffamaa jira." data-en="Registration for new students is now open across all nine training departments.">Galmeen barattoota haaraa sagantaalee leenjii hundaaf kolleejjii keenyatti gaggeeffamaa jira.</p>
-    </div>
-
   </div>
 </section>
 
 <section id="register" class="section">
   <h2 data-om="Galmee Barattootaa" data-en="Student Registration">Galmee Barattootaa</h2>
-  <form onsubmit="sendReg(event)">
-    <input type="text" id="name" placeholder="Maqaa Guutuu / Full Name *" required>
-    <input type="tel" id="phone" placeholder="Lakkoofsa Bilbilaa / Phone Number *" required>
-    <select id="prog" required>
-      <option value="" data-om="Sagantaa Leenjii Filadhu *" data-en="Select Training Program *">Sagantaa Leenjii Filadhu *</option>
+  <form onsubmit="submitForm(event)">
+    <input type="text" id="fname" placeholder="Maqaa Guutuu / Full Name *" required>
+    <input type="tel" id="fphone" placeholder="Lakkoofsa Bilbilaa / Phone Number *" required>
+    <select id="fprog" required>
+      <option value="" data-om="Sagantaa Filadhu *" data-en="Select Program *">Sagantaa Filadhu *</option>
       <option>Crop Production</option>
       <option>Animal Health</option>
       <option>Garment Production</option>
       <option>Mechanics</option>
-      <option>Hardware Networking Service</option>
-      <option>Web Development & Database</option>
-      <option>Structural Construction Work</option>
+      <option>Hardware Networking</option>
+      <option>Web & Database</option>
+      <option>Structural Construction</option>
       <option>Wood Work Technology</option>
-      <option>Electrical Electronics Service</option>
+      <option>Electrical Electronics</option>
     </select>
-    <textarea id="msg" rows="3" placeholder="Yaada dabalataa / Additional Note (Optional)"></textarea>
-    <button type="submit" data-om="Galmee Ergi" data-en="Submit Registration">Galmee Ergi</button>
+    <button type="submit" data-om="Galmee Ergi" data-en="Submit">Galmee Ergi</button>
   </form>
 </section>
 
 <footer id="contact">
-  <p>📞 <span data-om="Bilbila" data-en="Phone">Bilbila</span>: <strong>0927301304</strong> | ✉ Email: gaseraTVETcollege2009@gmail.com</p>
-  <p>© 2026 Gasera TVET College • Kolleejjii BLTO Gaasaraa</p>
+  <p>📞 <span data-om="Bilbila" data-en="Phone">Bilbila</span>: <strong>0927301304</strong> | ✉ gaseraTVETcollege2009@gmail.com</p>
+  <p>© 2026 Gasera TVET College</p>
 </footer>
 
 <script>
-  let currentLang = 'om';
-
-  function setLang(lang) {
-    currentLang = lang;
-    document.getElementById('btn-om').classList.toggle('active', lang === 'om');
-    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-
-    document.querySelectorAll('[data-om]').forEach(el => {
-      el.textContent = el.getAttribute('data-' + lang);
-    });
+  let lang = 'om';
+  function switchLang(selected) {
+    lang = selected;
+    document.getElementById('btn-om').className = 'lang-btn' + (selected === 'om' ? ' active' : '');
+    document.getElementById('btn-en').className = 'lang-btn' + (selected === 'en' ? ' active' : '');
+    const items = document.querySelectorAll('[data-om]');
+    for (let i = 0; i < items.length; i++) {
+      items[i].textContent = items[i].getAttribute('data-' + selected);
+    }
   }
-
-  function sendReg(e) {
+  function submitForm(e) {
     e.preventDefault();
-    const n = document.getElementById('name').value;
-    const pr = document.getElementById('prog').value;
-    if (currentLang === 'om') {
-      alert('Galatoomi ' + n + '! Gaaffiin galmee kee (' + pr + ') qophaa\'eera. Odeeffannoo dabalataaf 0927301304 irratti bilbili.');
-    } else {
+    const n = document.getElementById('fname').value;
+    const p = document.getElementById('fprog').value;
+    alert(lang === 'om' ? 'Galatoomi ' + n + '! Gaaffiin (' + p + ') ergameera. Bilbila: 0927301304' : 'Thank you ' + n + '! Request for (' + p + ') sent. Call: 0927301304');
+  }
+</script>
+
+</body>
+</html>
