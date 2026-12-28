@@ -3,129 +3,125 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gasera TVET College | Kolleejjii BLTO Gaasaraa</title>
+<title>Gasera TVET College</title>
 <style>
-  :root { --primary: #0b4a82; --secondary: #1565c0; --accent: #f59e0b; --bg: #f1f5f9; --text: #1e293b; }
-  * { box-sizing: border-box; }
-  body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
-  header { background: var(--primary); color: #fff; padding: 14px 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.15); }
-  .brand { display: flex; align-items: center; gap: 12px; }
-  .brand img { height: 50px; width: 50px; border-radius: 50%; background: #fff; padding: 2px; object-fit: cover; }
-  nav { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; }
-  nav a { color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; transition: 0.2s; }
-  nav a:hover { color: var(--accent); }
-  .lang-box { display: flex; gap: 6px; }
-  .lang-btn { background: rgba(255,255,255,0.15); color: #fff; border: 1px solid rgba(255,255,255,0.6); padding: 6px 12px; border-radius: 5px; cursor: pointer; font-weight: bold; font-size: 13px; }
-  .lang-btn.active { background: #fff; color: var(--primary); border-color: #fff; }
-  .hero { background: linear-gradient(135deg, #0b4a82 0%, #1976d2 100%); color: #fff; text-align: center; padding: 70px 20px; }
-  .hero h1 { font-size: 2.3rem; margin: 0 0 12px; }
-  .hero p { font-size: 1.1rem; max-width: 700px; margin: 0 auto 24px; opacity: 0.95; }
-  .hero-btn { background: var(--accent); color: #000; padding: 12px 26px; border-radius: 6px; text-decoration: none; font-weight: bold; display: inline-block; }
-  .section { max-width: 1120px; margin: 45px auto; padding: 0 20px; }
-  .section-title { text-align: center; color: var(--primary); font-size: 1.8rem; margin-bottom: 8px; }
-  .section-sub { text-align: center; color: #64748b; margin-bottom: 30px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
-  .card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.07); transition: transform 0.2s; display: flex; flex-direction: column; }
-  .card:hover { transform: translateY(-4px); }
-  .card-img-wrap { width: 100%; height: 195px; background: #cbd5e1; position: relative; overflow: hidden; }
-  .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .card-body { padding: 20px; flex: 1; }
-  .card-body h3 { margin: 0 0 8px; color: var(--primary); font-size: 1.2rem; }
-  .badge { display: inline-block; background: #e0f2fe; color: #0369a1; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; margin-bottom: 10px; }
-  .reg-box { background: #fff; padding: 30px; border-radius: 10px; max-width: 650px; margin: 0 auto; box-shadow: 0 4px 12px rgba(0,0,0,0.07); }
-  form { display: grid; gap: 14px; }
-  input, select, textarea { padding: 12px; font-size: 15px; border: 1px solid #cbd5e1; border-radius: 6px; width: 100%; }
-  button[type="submit"] { background: var(--primary); color: #fff; border: none; padding: 13px; font-size: 16px; border-radius: 6px; cursor: pointer; font-weight: bold; }
-  button[type="submit"]:hover { background: var(--secondary); }
-  footer { background: #082f52; color: #e2e8f0; text-align: center; padding: 30px 20px; margin-top: 60px; }
+  body { font-family: Arial, sans-serif; margin: 0; background: #f3f6f9; color: #222; }
+  header { background: #0b4a82; color: #fff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  nav { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  nav a { color: #fff; text-decoration: none; font-weight: bold; }
+  .lang-btn { background: transparent; color: #fff; border: 1px solid #fff; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-weight: bold; }
+  .lang-btn.active { background: #fff; color: #0b4a82; }
+  .hero { background: #1565c0; color: #fff; text-align: center; padding: 50px 20px; }
+  .section { max-width: 1080px; margin: 35px auto; padding: 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card img { width: 100%; height: 180px; object-fit: cover; display: block; background: #cbd5e1; }
+  .card-text { padding: 16px; }
+  .card h3 { margin: 0 0 8px; color: #0b4a82; }
+  form { background: #fff; padding: 20px; border-radius: 8px; display: grid; gap: 12px; max-width: 600px; margin: auto; }
+  input, select, button[type="submit"] { padding: 10px; font-size: 15px; border: 1px solid #ccc; border-radius: 5px; }
+  button[type="submit"] { background: #0b4a82; color: #fff; border: none; font-weight: bold; cursor: pointer; }
+  footer { background: #082f52; color: #fff; text-align: center; padding: 20px; margin-top: 40px; }
 </style>
 </head>
 <body>
 
 <header>
-  <div class="brand">
-    <img src="logo.jpg" alt="Gasera TVET Logo" onerror="this.style.display='none'">
-    <div>
-      <strong style="font-size:17px;">Gasera TVET College</strong><br>
-      <small style="opacity:0.85;">Kolleejjii BLTO Gaasaraa</small>
-    </div>
+  <div style="display:flex; align-items:center; gap:10px;">
+    <img src="logo.jpg" alt="Logo" style="height:48px; width:48px; border-radius:50%; background:#fff;">
+    <strong>Gasera TVET College</strong>
   </div>
   <nav>
-    <a href="#about" data-om="Waa'ee" data-en="About">Waa'ee</a>
     <a href="#programs" data-om="Sagantaalee" data-en="Programs">Sagantaalee</a>
     <a href="#news" data-om="Oduu" data-en="News">Oduu</a>
     <a href="#register" data-om="Galmee" data-en="Register">Galmee</a>
-    <a href="#contact" data-om="Quunnamtii" data-en="Contact">Quunnamtii</a>
-    <div class="lang-box">
-      <button type="button" class="lang-btn active" id="btn-om" onclick="changeLang('om')">Afaan Oromoo</button>
-      <button type="button" class="lang-btn" id="btn-en" onclick="changeLang('en')">English</button>
-    </div>
+    <button type="button" class="lang-btn active" id="btn-om" onclick="setLanguage('om')">Afaan Oromoo</button>
+    <button type="button" class="lang-btn" id="btn-en" onclick="setLanguage('en')">English</button>
   </nav>
 </header>
 
 <section class="hero">
   <h1 data-om="Ogummaan Jireenya Jijjiira" data-en="Skills Transform Lives">Ogummaan Jireenya Jijjiira</h1>
-  <p data-om="Kolleejjii Barnootaa fi Leenjii Teeknikaa fi Ogummaa Gaasaraa — Leenjii qabatamaa, kalaqaa fi carraa hojii uumuu cimsuu (Bara Hundeeffamaa: 2009)." data-en="Gasera Technical and Vocational Education and Training (TVET) College — Empowering trainees with practical skills, innovation, and job creation (Est. 2009 E.C.).">Kolleejjii Barnootaa fi Leenjii Teeknikaa fi Ogummaa Gaasaraa — Leenjii qabatamaa, kalaqaa fi carraa hojii uumuu cimsuu (Bara Hundeeffamaa: 2009).</p>
-  <a href="#register" class="hero-btn" data-om="Amma Galmaa'i" data-en="Apply Now">Amma Galmaa'i</a>
-</section>
-
-<section id="about" class="section">
-  <h2 class="section-title" data-om="Waa'ee Kolleejjii Keenya" data-en="About Our College">Waa'ee Kolleejjii Keenya</h2>
-  <p class="section-sub" data-om="Kolleejjiin BLTO Gaasaraa bara 2009 irraa eegalee dargaggootaa fi hawaasa naannoof leenjii teeknikaa fi ogummaa qulqullina qabu kennuun misooma diinagdee fi of danda'uu deeggaraa jira." data-en="Since 2009 E.C., Gasera TVET College has been delivering high-quality technical and vocational training to equip youth with practical expertise and self-reliance.">Kolleejjiin BLTO Gaasaraa bara 2009 irraa eegalee dargaggootaa fi hawaasa naannoof leenjii teeknikaa fi ogummaa qulqullina qabu kennuun misooma diinagdee fi of danda'uu deeggaraa jira.</p>
+  <p data-om="Kolleejjii BLTO Gaasaraa — Leenjii qabatamaa fi kalaqaan carraa hojii uumuu." data-en="Gasera TVET College — Practical training and innovation for job creation.">Kolleejjii BLTO Gaasaraa — Leenjii qabatamaa fi kalaqaan carraa hojii uumuu.</p>
 </section>
 
 <section id="programs" class="section">
-  <h2 class="section-title" data-om="Sagantaalee Leenjii (9)" data-en="Training Programs (9)">Sagantaalee Leenjii (9)</h2>
-  <p class="section-sub" data-om="Ogummaawwan qabatamaa gabaa hojiif qophaa'an" data-en="Hands-on vocational departments tailored for career success">Ogummaawwan qabatamaa gabaa hojiif qophaa'an</p>
+  <h2 data-om="Sagantaalee Leenjii (9)" data-en="Training Programs (9)">Sagantaalee Leenjii (9)</h2>
   <div class="grid">
+    <div class="card"><img src="https://wikimedia.org" alt="Crop"><div class="card-text"><h3>Crop Production</h3><p data-om="Oomisha midhaanii fi mala qonnaa fooyya'aa." data-en="Crop cultivation and modern farming practices.">Oomisha midhaanii fi mala qonnaa fooyya'aa.</p></div></div>
+    <div class="card"><img src="https://wikimedia.org" alt="Animal Health"><div class="card-text"><h3>Animal Health</h3><p data-om="Eegumsa fayyaa beeyladaa fi ittisa dhukkubaa." data-en="Livestock healthcare and disease prevention.">Eegumsa fayyaa beeyladaa fi ittisa dhukkubaa.</p></div></div>
+    <div class="card"><img src="https://wikimedia.org" alt="Garment"><div class="card-text"><h3>Garment Production</h3><p data-om="Dizaayinii uffataa, muruufi hodhuu ammayyaa." data-en="Fashion design, cutting, and modern sewing.">Dizaayinii uffataa, muruufi hodhuu ammayyaa.</p></div></div>
+    <div class="card"><img src="https://wikimedia.org" alt="Mechanics"><div class="card-text"><h3>Mechanics</h3><p data-om="Suphaa maashinootaa fi konkolaataa." data-en="Machinery and automotive servicing.">Suphaa maashinootaa fi konkolaataa.</p></div></div>
+    <div class="card"><img src="https://wikimedia.org" alt="Hardware"><div class="card-text"><h3>Hardware Networking</h3><p data-om="Kompiitara suphuu fi networkii ijaaruu." data-en="Computer repair and network installation.">Kompiitara suphuu fi networkii ijaaruu.</p></div></div>
+    <div class="card"><img src="https://wikimedia.org" alt="Web"><div class="card-text"><h3>Web & Database</h3><p data-om="Weebsaayitii ijaaruu fi kuusdeetaa bulchuu." data-en="Web development and database administration.">Weebsaayitii ijaaruu fi kuusdeetaa bulchuu.</p></div></div>
+    <div class="card"><img src="https://wikimedia.org" alt="Construction"><div class="card-text"><h3>Structural Construction</h3><p data-om="Hojii ijaarsaa gamoo fi dubbisa kaartaa." data-en="Building construction and blueprint reading.">Hojii ijaarsaa gamoo fi dubbisa kaartaa.</p></div></div>
+    <div class="card"><img src="https://wikimedia.org" alt="Wood Work"><div class="card-text"><h3>Wood Work Technology</h3><p data-om="Hojii mukaa fi meeshaalee manaa tolchuu." data-en="Carpentry and furniture manufacturing.">Hojii mukaa fi meeshaalee manaa tolchuu.</p></div></div>
+    <div class="card"><img src="https://wikimedia.org" alt="Electrical"><div class="card-text"><h3>Electrical Electronics</h3><p data-om="Meeshaalee elektirikii fi elektirooniksii suphuu." data-en="Electrical and electronic equipment servicing.">Meeshaalee elektirikii fi elektirooniksii suphuu.</p></div></div>
+  </div>
+</section>
 
+<section id="news" class="section">
+  <h2 data-om="Oduu fi Hojiiwwan Kolleejjii" data-en="College News & Activities">Oduu fi Hojiiwwan Kolleejjii</h2>
+  <div class="grid">
     <div class="card">
-      <div class="card-img-wrap"><img src="https://pexels.com" alt="Crop Production"></div>
-      <div class="card-body">
-        <span class="badge" data-om="Qonna" data-en="Agriculture">Qonna</span>
-        <h3>Crop Production</h3>
-        <p data-om="Oomisha midhaanii, qophii lafaa, kunuunsa biqiltuu fi mala qonnaa ammayyaa." data-en="Crop cultivation, soil management, plant care, and modern agricultural practices.">Oomisha midhaanii, qophii lafaa, kunuunsa biqiltuu fi mala qonnaa ammayyaa.</p>
+      <img src="hojii1.jpg" alt="Leenjii" onerror="this.style.display='none'">
+      <div class="card-text">
+        <h3 data-om="Leenjii Dhaweessummaa Aanaa Gaasaraa" data-en="Entrepreneurship Training in Gasera">Leenjii Dhaweessummaa Aanaa Gaasaraa</h3>
+        <small>Muddee 09/04/2019</small>
+        <p data-om="Qindoomina Waajjira Bulchiinsaa, Waajjira DCI fi Kolleejjii BLTO Gaasaraatiin hojjettoota mootummaatiif leenjiin dhaweessummaa kennamaa jira. Obboo Zannaba Warqinaa fi Inst. Abdurahamaan Umar kaayyoo leenjichaa ibsaniiru." data-en="Joint entrepreneurship training by Gasera Administration, DCI Office, and Gasera TVET College is underway for civil servants, led by Mr. Zenebe Workina and Dean Inst. Abdurahman Umer.">Qindoomina Waajjira Bulchiinsaa, Waajjira DCI fi Kolleejjii BLTO Gaasaraatiin hojjettoota mootummaatiif leenjiin dhaweessummaa kennamaa jira. Obboo Zannaba Warqinaa fi Inst. Abdurahamaan Umar kaayyoo leenjichaa ibsaniiru.</p>
       </div>
     </div>
+  </div>
+</section>
 
-    <div class="card">
-      <div class="card-img-wrap"><img src="https://pexels.com" alt="Animal Health"></div>
-      <div class="card-body">
-        <span class="badge" data-om="Fayyaa Beeyladaa" data-en="Veterinary">Fayyaa Beeyladaa</span>
-        <h3>Animal Health</h3>
-        <p data-om="Eegumsa fayyaa beeyladaa, ittisa dhukkubaa fi tajaajila yaala beeyladaa." data-en="Livestock healthcare, disease prevention, and veterinary clinical services.">Eegumsa fayyaa beeyladaa, ittisa dhukkubaa fi tajaajila yaala beeyladaa.</p>
-      </div>
-    </div>
+<section id="register" class="section">
+  <h2 style="text-align:center;" data-om="Galmee Barattootaa" data-en="Student Registration">Galmee Barattootaa</h2>
+  <form onsubmit="handleReg(event)">
+    <input type="text" id="rname" placeholder="Maqaa Guutuu / Full Name *" required>
+    <input type="tel" id="rphone" placeholder="Lakkoofsa Bilbilaa / Phone *" required>
+    <select id="rprog" required>
+      <option value="" data-om="Sagantaa Filadhu *" data-en="Select Program *">Sagantaa Filadhu *</option>
+      <option>Crop Production</option>
+      <option>Animal Health</option>
+      <option>Garment Production</option>
+      <option>Mechanics</option>
+      <option>Hardware Networking</option>
+      <option>Web & Database</option>
+      <option>Structural Construction</option>
+      <option>Wood Work Technology</option>
+      <option>Electrical Electronics</option>
+    </select>
+    <button type="submit" data-om="Galmee Ergi" data-en="Submit">Galmee Ergi</button>
+  </form>
+</section>
 
-    <div class="card">
-      <div class="card-img-wrap"><img src="https://pexels.com" alt="Garment Production"></div>
-      <div class="card-body">
-        <span class="badge" data-om="Oomisha Uffataa" data-en="Textile">Oomisha Uffataa</span>
-        <h3>Garment Production</h3>
-        <p data-om="Dizaayinii uffataa, safara, muruufi hodhuu maashina ammayyaatiin." data-en="Fashion design, pattern cutting, and industrial garment sewing.">Dizaayinii uffataa, safara, muruufi hodhuu maashina ammayyaatiin.</p>
-      </div>
-    </div>
+<footer>
+  <p>📞 <span data-om="Bilbila" data-en="Phone">Bilbila</span>: <strong>0927301304</strong> | ✉ gaseraTVETcollege2009@gmail.com</p>
+  <p>© 2026 Gasera TVET College • Kolleejjii BLTO Gaasaraa</p>
+</footer>
 
-    <div class="card">
-      <div class="card-img-wrap"><img src="https://pexels.com" alt="Mechanics"></div>
-      <div class="card-body">
-        <span class="badge" data-om="Makaanikaa" data-en="Automotive & Mechanical">Makaanikaa</span>
-        <h3>Mechanics</h3>
-        <p data-om="Suphaa maashinootaa, konkolaataa fi hojii teeknikaa garaagaraa." data-en="Machinery servicing, automotive diagnostics, and mechanical repair.">Suphaa maashinootaa, konkolaataa fi hojii teeknikaa garaagaraa.</p>
-      </div>
-    </div>
+<script>
+  var activeLang = 'om';
+  function setLanguage(lang) {
+    activeLang = lang;
+    document.getElementById('btn-om').className = lang === 'om' ? 'lang-btn active' : 'lang-btn';
+    document.getElementById('btn-en').className = lang === 'en' ? 'lang-btn active' : 'lang-btn';
+    var elements = document.querySelectorAll('[data-om]');
+    for (var i = 0; i < elements.length; i++) {
+      elements[i].innerText = elements[i].getAttribute('data-' + lang);
+    }
+  }
+  function handleReg(e) {
+    e.preventDefault();
+    var name = document.getElementById('rname').value;
+    var prog = document.getElementById('rprog').value;
+    if (activeLang === 'om') {
+      alert('Galatoomi ' + name + '! Gaaffiin galmee (' + prog + ') ergameera. Bilbila: 0927301304');
+    } else {
+      alert('Thank you ' + name + '! Registration for (' + prog + ') submitted. Call: 0927301304');
+    }
+  }
+</script>
 
-    <div class="card">
-      <div class="card-img-wrap"><img src="https://pexels.com" alt="Hardware Networking"></div>
-      <div class="card-body">
-        <span class="badge">ICT</span>
-        <h3>Hardware Networking Service</h3>
-        <p data-om="Kompiitara suphuu, networkii ijaaruu fi rakkoo teeknikaa furuu." data-en="Computer hardware maintenance, network installation, and IT troubleshooting.">Kompiitara suphuu, networkii ijaaruu fi rakkoo teeknikaa furuu.</p>
-      </div>
-    </div>
-
-    <div class="card">
-      <div class="card-img-wrap"><img src="https://pexels.com" alt="Web & Database"></div>
-      <div class="card-body">
-        <span class="badge">ICT</span>
-        <h3>Web Development & Database</h3>
+</body>
+</html>
